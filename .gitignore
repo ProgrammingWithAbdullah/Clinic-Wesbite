@@ -22,3 +22,8 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .env
+
+# Keep secrets and local editor settings out of git
+.env.*
+!.env.example
+.vscode/
